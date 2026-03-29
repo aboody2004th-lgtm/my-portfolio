@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>عنّي</title>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">الرئيسية</a> |
+    <a href="contact.html">تواصل</a> |
+    <a href="about.html">عنّي</a>
+</nav>
+
+<h1>دراستي وخبراتي</h1>
+<p>أنا أدرس في الجامعة ذكية للعلوم والتقنية وتخصصي جرافيك ديزاين ...</p>
+<p>عندي خبرة في اعمال ديكور والبناء ...</p>
+
+</body>
+</html>

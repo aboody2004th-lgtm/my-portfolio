@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الرئيسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">الرئيسية</a> | 
+        <a href="about.html">عني</a> | 
+        <a href="contact.html">تواصل معي</a> | 
+        <a href="visitors.html">نموذج الزوار</a>
+    </nav>
+    
+    <div class="container">
+        <h1>مرحباً، أنا عبد الله 👋</h1>
+        <p>هذا هو موقعي الشخصي المطور باستخدام HTML و CSS، بناءً على ما تعلمته في المحاضرة.</p>
+        
+        <h2 style="text-align: center; margin-top: 40px;">مكتبة أعمالي</h2>
+        <div class="portfolio-gallery">
+            <div class="project-card">
+                <img src="project1.jpg" alt="مشروع 1">
+                <h3>المشروع الأول</h3>
+                <p>وصف بسيط لمشروعي الأول وتقنياته.</p>
+            </div>
+            <div class="project-card">
+                <img src="project2.jpg" alt="مشروع 2">
+                <h3>المشروع الثاني</h3>
+                <p>تفاصيل حول مهاراتي المطبقة هنا.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

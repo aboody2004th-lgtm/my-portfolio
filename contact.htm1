@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>التواصل</title>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">الرئيسية</a> |
+    <a href="contact.html">تواصل</a> |
+    <a href="about.html">عنّي</a>
+</nav>
+
+<h1>وسائل التواصل</h1>
+<p>رقمي: 0504229923</p>
+<p>ايميلي: aboody2004th@gmail.com</p>
+
+</body>
+</html>

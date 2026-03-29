@@ -1,0 +1,120 @@
+/* 1. تعريف المتغيرات للألوان (شريحة 6) */
+:root {
+    --main-blue: #2980b9; /* كود سداسي عشر */
+    --accent-red: #e74c3c;
+    --dark-grey: #333;
+    --light-bg: rgb(244, 244, 244); /* دالة rgb */
+}
+
+/* 2. تنسيق محدد الوسمة (Tag Selector) لجسم الصفحة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+    color: var(--dark-grey);
+}
+
+/* 3. تنسيق شريط التنقل (Navigation) */
+nav {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--main-blue);
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+/* 4. استخدام الفئة المستعارة hover (شريحة 6) */
+nav a:hover {
+    color: var(--accent-red);
+    text-decoration: underline;
+}
+
+/* 5. تنسيق الحاوية الرئيسية (Class Selector) */
+.container {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 { 
+    color: var(--main-blue); 
+    border-bottom: 2px solid var(--main-blue); 
+    padding-bottom: 10px; 
+    text-align: center;
+}
+
+/* 6. تنسيق نموذج الزوار (شريحة 14) */
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: bold; }
+input, textarea { 
+    width: 100%; 
+    padding: 10px; 
+    border: 1px solid #ccc; 
+    border-radius: 5px; 
+    box-sizing: border-box; /* لضمان عدم خروج المدخلات عن الإطار */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--main-blue);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+button:hover { background-color: #1c5982; }
+
+/* 7. تنسيق مكتبة الأعمال (الصور) */
+.portfolio-gallery {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 220px;
+    text-align: center;
+    border: 1px solid #ddd;
+    transition: transform 0.3s, box-shadow 0.3s; /* تمهيد للحركة */
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* تحريك البطاقة للأعلى */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+    border-color: var(--accent-red);
+}
+
+.project-card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.project-card p {
+    font-size: 14px;
+    color: #666;
+}
